@@ -1,0 +1,8 @@
+[run]
+source =
+    bun.py
+
+[report]
+omit =
+    tests/*
+    */__pycache__/*

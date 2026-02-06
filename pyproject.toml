@@ -1,0 +1,10 @@
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = [
+    "-v",                           # Verbose output
+    "--cov=./praktikum",              # Coverage for praktikum package
+    "--cov-report=term-missing",    # Show missing lines in terminal
+    "--cov-report=html",            # Generate HTML coverage report
+    "--cov-config=.coveragerc"
+]
